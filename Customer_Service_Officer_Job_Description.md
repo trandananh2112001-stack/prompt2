@@ -1,3 +1,15 @@
+# Recruitment Summary
+
+| Item | Summary |
+|---|---|
+| Job Title | Customer Service Officer |
+| Main purpose of the role | Deliver timely, accurate, and professional support to customers across phone, email, and internal systems, resolve issues, maintain service quality, and support smooth day-to-day customer service operations. |
+| Key responsibilities | • Respond to customer enquiries by phone and email professionally and timely.<br>• Resolve customer issues, complaints, and service requests in line with company procedures.<br>• Maintain accurate customer records in the CRM system.<br>• Escalate complex customer matters to the Team Leader when required.<br>• Work closely with internal departments to ensure customer issues are resolved efficiently. |
+| Essential selection criteria | • Previous experience in a customer service, call centre, or administrative support role.<br>• Strong verbal and written communication skills.<br>• Ability to manage multiple tasks and prioritise work in a fast-paced environment.<br>• High attention to detail and accuracy in record-keeping.<br>• Confidence using Microsoft Office and customer management systems. |
+| Preferred criteria | • Experience using a CRM platform such as Salesforce or HubSpot.<br>• Certificate or diploma in business administration, customer service, or a related field.<br>• Experience handling customer complaints or service recovery situations. |
+
+---
+
 # Customer Service Officer
 
 **Position Title:** Customer Service Officer
